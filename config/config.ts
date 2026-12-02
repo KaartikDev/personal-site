@@ -1,9 +1,10 @@
 export const config = {
   name: "Kaartik Tejwani",
   bio: [
-    "I'm a CS student at UCLA who loves building things. I started Bruin Software Engineers to help students adapt as generative AI changes software engineering, build real projects, and connect with working engineers. Recently, my team won two challenges at LA Hacks (1,000+ hackers) with Accent, an accessibility assistant for elderly users and non-English speakers built with Gemini 3.1.",
+    "I'm a CS student at UCLA interested in LLM systems, inference optimization. I also love spending time in the outdoors and building communities.",
+    "Currently, I'm an incoming MTS intern at Abridge, founder of Bruin Software Engineers, and winner of two first-place awards at LA Hacks 2026 (1,000+ hackers).",
   ],
-  cta: "Email me if you'd like to work together.",
+  cta: "Feel free to reach out if you'd like to work together!",
   social: {
     email: "mailto:ktejwani81@ucla.edu",
     twitter: "",
@@ -102,10 +103,12 @@ export const config = {
       links: [],
     },
     {
-      title: "Skiing Web App",
-      tagline: "Built APIs for lift, trail, and resort status. Redis caching reduces repeated MongoDB reads; protected update endpoints use bearer-token authentication and rate limiting.",
-      tech: ["Node.js", "Express", "tRPC", "Redis", "MongoDB"],
-      links: [],
+      title: "BudgetSight",
+      tagline: "Built a local-first workspace for tracking Codex threads, token usage, estimated API spend, and outcomes, with SQLite event storage and optional local model analysis.",
+      tech: ["React", "Node.js", "Express", "SQLite", "Ollama"],
+      links: [
+        { label: "GitHub", url: "https://github.com/KaartikDev/budget-sight" },
+      ],
     },
   ],
 };

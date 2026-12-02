@@ -39,6 +39,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`dark ${fraunces.variable} ${sora.variable} ${plexMono.variable}`}
     >
       <head>

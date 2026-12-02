@@ -11,7 +11,7 @@ export function Experience() {
 
   const toggle = (ci: number, ri: number) => {
     const key = `${ci}-${ri}`;
-    setExpanded((prev) => ({ ...prev, [key]: !prev[key] }));
+    setExpanded((prev) => ({ ...prev, [key]: !(prev[key] ?? true) }));
   };
 
   return (
@@ -48,7 +48,7 @@ export function Experience() {
               {company.roles.map((role, ri) => {
                 const hasDetails =
                   (role.bullets?.length ?? 0) > 0 || (role.tech?.length ?? 0) > 0;
-                const open = !!expanded[`${ci}-${ri}`];
+                const open = expanded[`${ci}-${ri}`] ?? true;
 
                 return (
                   <div key={ri}>

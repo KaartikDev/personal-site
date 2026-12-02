@@ -409,7 +409,11 @@ export default function Waves({
       window.removeEventListener("mousemove", onMouseMove);
       window.removeEventListener("touchmove", onTouchMove);
       observer?.disconnect();
-      if (frameIdRef.current !== null) cancelAnimationFrame(frameIdRef.current);
+      if (frameIdRef.current !== null) {
+        cancelAnimationFrame(frameIdRef.current);
+        // Effects restart during Fast Refresh while refs keep their values.
+        frameIdRef.current = null;
+      }
     };
   }, []);
 
