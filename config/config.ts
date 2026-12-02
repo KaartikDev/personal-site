@@ -1,7 +1,7 @@
 export const config = {
   name: "Kaartik Tejwani",
   bio: [
-    "I'm a CS student at UCLA interested in LLM systems, inference optimization. I also love spending time in the outdoors and building communities.",
+    "I'm a CS student at UCLA interested in LLM systems, inference optimization, and distributed systems. I also love spending time in the outdoors and building communities.",
     "Currently, I'm an incoming MTS intern at Abridge, founder of Bruin Software Engineers, and winner of two first-place awards at LA Hacks 2026 (1,000+ hackers).",
   ],
   cta: "Feel free to reach out if you'd like to work together!",
